@@ -1,0 +1,2 @@
+model,k,evaluation_users,precision,recall,hit_rate,ndcg
+Popularity - Positive Count,10,492,0.1136178861788618,0.04774293984578199,0.42073170731707316,0.12612360857863567
