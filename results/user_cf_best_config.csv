@@ -1,0 +1,2 @@
+model,k,evaluation_users,precision,recall,hit_rate,ndcg,n_neighbors
+User CF - 100 Neighbors,10,492,0.11951219512195123,0.06019379032633662,0.4451219512195122,0.13883235264327676,100
