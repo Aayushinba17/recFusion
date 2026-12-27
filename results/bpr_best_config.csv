@@ -1,0 +1,2 @@
+model,k,evaluation_users,precision,recall,hit_rate,ndcg,epoch,loss,n_factors
+BPR Matrix Factorization,10,492,0.1105691056910571,0.04598468003239674,0.4065040650406504,0.12307323212348246,8,0.29928058767318727,8
